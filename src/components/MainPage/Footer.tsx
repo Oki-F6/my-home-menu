@@ -1,8 +1,16 @@
+import Image from "next/image";
+
 export const Footer = () => {
   return (
     <div>
       <div className="bottom-cat">
-        <img src="images/Cats.png" alt="Cats" />
+        <Image
+          src="/images/Cats.png"
+          alt="Cats"
+          width={396}
+          height={574}
+          sizes="(max-width: 490px) 100vw, 396px"
+        />
       </div>
 
       <footer className="footer">

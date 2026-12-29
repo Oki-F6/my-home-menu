@@ -4,6 +4,7 @@ import { recipes as allRecipes } from "@/data/recipes.json";
 import { RecipeIngredients } from "./RecipeIngredients";
 import { RecipeSteps } from "./RecipeSteps";
 import Link from "next/link";
+import Image from "next/image";
 
 const recipes = allRecipes as Recipe[];
 
@@ -36,7 +37,7 @@ export const FoodPage = ({ id }: FoodPageProps) => {
       <div style={{ width: '100%', display: 'flex', justifyContent: 'flex-start' }}>
         <Link href="/" className="back-button">
           {/* Добавлен слеш в начале пути для корректной работы на хостинге */}
-          <img src="/images/icons/left.svg" alt="back" width="20" height="20" />
+          <Image src="/images/icons/left.svg" alt="back" width={20} height={20} />
           <span style={{ fontWeight: 400 }}>Назад</span>
         </Link>
       </div>

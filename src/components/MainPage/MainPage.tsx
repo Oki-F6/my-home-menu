@@ -2,6 +2,7 @@ import { Recipe, foodTypes } from "@/types";
 import { recipes as allRecipes } from "@/data/recipes.json";
 import { FoodSection } from "./FoodSection";
 import { Nav } from "./Nav";
+import Image from "next/image";
 
 const recipes = allRecipes as Recipe[];
 
@@ -21,7 +22,13 @@ export const MainPage = () => {
       </div>
 
       <div className="bottom-cat">
-        <img src="images/Cats.png" alt="Cats" />
+        <Image
+          src="/images/Cats.png"
+          alt="Cats"
+          width={396}
+          height={574}
+          sizes="(max-width: 490px) 100vw, 396px"
+        />
       </div>
     </div>
   );

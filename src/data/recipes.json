@@ -298,7 +298,7 @@
     {
       "id": 112,
       "type": "Ужин",
-      "photo": "images/makaroni_pomidori.png",
+      "photo": "/images/makaroni_pomidori.png",
       "title": "Макароны + соус из помидоров",
       "time": "20 м",
       "price": 200,
